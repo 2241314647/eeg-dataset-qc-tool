@@ -27,8 +27,11 @@ python -m eeg_qc.cli data/simulated_eeg.csv --sfreq 256 --out reports/demo_qc
 
 Git:
 
-- Pending during initial file creation; completed in the follow-up run if a local commit exists.
+- Initialized a local git repository.
+- Created commit `7ebfb8d` with message `Create EEG dataset QC tool`.
 
 GitHub:
 
-- Pending during initial file creation; see final automation summary for upload status.
+- Confirmed proxy availability at `http://127.0.0.1:7897`.
+- Confirmed GitHub CLI authentication for account `2241314647`.
+- Created and pushed public repository: `https://github.com/2241314647/eeg-dataset-qc-tool`.
